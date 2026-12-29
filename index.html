@@ -275,9 +275,10 @@
     .role-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
     h3 { margin-bottom: .3rem; font-size: clamp(1.2rem, 2vw, 1.5rem); letter-spacing: -.04em; line-height: 1.25; }
     .place { margin: 0 0 1rem; color: var(--muted); font-size: .92rem; }
-    .role-card ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6rem 1.35rem; margin: 0; padding: 0; list-style: none; }
+    .role-card ul { display: grid; grid-template-columns: minmax(0, 1fr); gap: .55rem; margin: 0; padding: 0; list-style: none; }
     .role-card li { position: relative; padding-left: 1.1rem; color: var(--muted); font-size: .93rem; }
     .role-card li::before { content: ""; position: absolute; top: .65em; left: 0; width: .45rem; height: .45rem; border-radius: 50%; background: var(--brand); }
+    .role-summary { margin: -.15rem 0 .95rem; color: var(--ink); font-size: .95rem; line-height: 1.65; }
     .project-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
     .project-card {
       display: flex; min-height: 18.5rem; flex-direction: column; padding: 1.4rem;
@@ -466,15 +467,21 @@
       </div>
       <div class="timeline">
         <article class="role-card">
-          <div class="date"><time datetime="2026-06">Jun 2026</time> – Present</div>
+          <div class="date"><time datetime="2026-06">June 2026</time> – Present</div>
           <div>
             <div class="role-head"><h3>IT Executive &amp; Social Media Manager</h3></div>
-            <p class="place">IDio IT Ltd · Gulshan 1, Dhaka · Part of Pushpodhara Properties Limited</p>
+            <p class="place">IDio IT Ltd · Gulshan 1, Dhaka</p>
+            <p class="role-summary">IDio IT Ltd is a real estate company. Its parent company is Pushpodhara Properties Limited.</p>
             <ul>
-              <li>Handle day-to-day IT operations and troubleshoot hardware, software, networking, and general technical issues.</li>
-              <li>Manage the company’s social presence, content planning, and brand consistency across digital channels.</li>
-              <li>Coordinate promotional content and run engagement-focused campaigns that generate inquiries.</li>
-              <li>Research trends, audiences, and competitors; review campaign performance to find practical improvements.</li>
+              <li><strong>Social media management.</strong> Manage and maintain the company’s presence across its digital platforms, keeping posts, profile details, and tone consistent.</li>
+              <li><strong>Content planning.</strong> Plan and organize content around the brand’s objectives and the audience’s interests, coordinating with team members so posts go out on time.</li>
+              <li><strong>Content creation.</strong> Create and coordinate engaging digital content, promotional materials, and campaign-related content.</li>
+              <li><strong>Engagement.</strong> Run engagement-focused ads and content, monitor comments, messages, and overall interaction, and respond to the community.</li>
+              <li><strong>Lead generation.</strong> Generate leads for the company through digital campaigns, turning audience interest into inquiries.</li>
+              <li><strong>Campaigns and brand awareness.</strong> Support digital marketing campaigns that grow brand awareness and online reach.</li>
+              <li><strong>Research and performance.</strong> Research social media trends, content formats, audience behavior, and competitors, then track performance to find ways to improve engagement and reach.</li>
+              <li><strong>Brand consistency.</strong> Keep messaging, visual presentation, and communication consistent across every digital channel.</li>
+              <li><strong>IT support.</strong> Handle day-to-day IT operations, troubleshooting hardware, software, networking, and general technical issues for the team.</li>
             </ul>
           </div>
         </article>
