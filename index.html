@@ -50,6 +50,29 @@
       font-size: 1rem;
       line-height: 1.65;
     }
+    body > main, body > footer { position: relative; z-index: 1; }
+    .ambient-backdrop {
+      position: fixed; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; contain: strict;
+    }
+    .ambient-orb {
+      position: absolute; width: clamp(18rem, 42vw, 38rem); aspect-ratio: 1; border-radius: 50%;
+      filter: blur(56px); opacity: .48; mix-blend-mode: screen; will-change: transform;
+    }
+    .ambient-orb--cyan {
+      top: -16%; left: -14%;
+      background: radial-gradient(circle, color-mix(in srgb, var(--brand) 62%, transparent) 0%, color-mix(in srgb, var(--brand) 26%, transparent) 38%, transparent 72%);
+      animation: orb-drift-cyan 9s ease-in-out infinite alternate;
+    }
+    .ambient-orb--blue {
+      top: 28%; right: -20%;
+      background: radial-gradient(circle, color-mix(in srgb, #2784ff 56%, transparent) 0%, color-mix(in srgb, #2784ff 24%, transparent) 40%, transparent 72%);
+      animation: orb-drift-blue 12s ease-in-out -4s infinite alternate;
+    }
+    .ambient-orb--lime {
+      bottom: -28%; left: 28%;
+      background: radial-gradient(circle, color-mix(in srgb, var(--lime) 52%, transparent) 0%, color-mix(in srgb, var(--lime) 22%, transparent) 38%, transparent 72%);
+      animation: orb-drift-lime 14s ease-in-out -7s infinite alternate;
+    }
     body::before {
       content: "";
       position: fixed;
@@ -88,6 +111,18 @@
     @keyframes grid-drift {
       from { transform: translate3d(0, 0, 0); }
       to { transform: translate3d(0, 52px, 0); }
+    }
+    @keyframes orb-drift-cyan {
+      from { transform: translate3d(-5vw, -2vh, 0) scale(.78); }
+      to { transform: translate3d(15vw, 13vh, 0) scale(1.14); }
+    }
+    @keyframes orb-drift-blue {
+      from { transform: translate3d(10vw, -10vh, 0) scale(1.12); }
+      to { transform: translate3d(-15vw, 12vh, 0) scale(.78); }
+    }
+    @keyframes orb-drift-lime {
+      from { transform: translate3d(-12vw, 9vh, 0) scale(.82); }
+      to { transform: translate3d(13vw, -12vh, 0) scale(1.12); }
     }
     .opening-screen[hidden] { display: none; }
     .opening-screen {
@@ -374,6 +409,11 @@
   </style>
 </head>
 <body>
+  <div class="ambient-backdrop" aria-hidden="true">
+    <span class="ambient-orb ambient-orb--cyan"></span>
+    <span class="ambient-orb ambient-orb--blue"></span>
+    <span class="ambient-orb ambient-orb--lime"></span>
+  </div>
   <div class="opening-screen" id="opening-screen" role="dialog" aria-modal="true" aria-labelledby="opening-title" hidden>
     <div class="opening-shell">
       <div class="opening-topline"><span>MH SHOVON / PORTFOLIO</span><span>IT &amp; DIGITAL</span></div>
