@@ -226,7 +226,7 @@
     .nav-links a:hover, .nav-links a:focus-visible { color: var(--brand); transform: translateY(-2px); }
     .nav-links .nav-contact { color: var(--ink); padding: 0; border: 0; border-radius: 0; }
     .hero { padding: clamp(3rem, 7vw, 6.6rem) 0 clamp(3.5rem, 7vw, 6.5rem); }
-    .hero-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(17rem, .75fr); align-items: center; gap: clamp(2.5rem, 8vw, 7rem); }
+    .hero-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(17rem, .75fr); align-items: center; gap: clamp(2rem, 5vw, 4rem); }
     .eyebrow, .date, .project-type, .mini-label {
       font-size: .76rem; font-weight: 750; letter-spacing: .105em; text-transform: uppercase;
     }
@@ -235,9 +235,10 @@
     .eyebrow::before { content: ""; width: 1.8rem; height: 2px; background: currentColor; }
     h1, h2, h3, p { margin-top: 0; }
     h1 {
-      max-width: 13ch; margin-bottom: 1.1rem; font-size: clamp(3rem, 7.3vw, 6.1rem);
+      max-width: 15ch; margin-bottom: 1.1rem; font-size: clamp(3rem, 6vw, 5.2rem);
       font-weight: 790; letter-spacing: -.075em; line-height: .98;
     }
+    .name-first { white-space: nowrap; }
     .name-accent { color: var(--brand); text-shadow: 0 0 32px color-mix(in srgb, var(--brand) 24%, transparent); }
     .hero-title { color: var(--muted); font-size: clamp(1.25rem, 2.2vw, 1.65rem); font-weight: 620; letter-spacing: -.035em; margin: 0 0 1.15rem; }
     .lede { max-width: 40rem; color: var(--muted); font-size: clamp(1.05rem, 1.5vw, 1.18rem); margin-bottom: 1.8rem; }
@@ -391,6 +392,8 @@
       .portrait-frame img, .portrait-frame::before { border-radius: .9rem; }
       .portrait-tag { right: -1rem; bottom: .75rem; padding: .65rem .8rem; font-size: .74rem; }
       h1 { font-size: clamp(2.85rem, 13vw, 4.2rem); }
+      .hero h1 { max-width: 13ch; }
+      .name-first { white-space: normal; }
       .hero-title { font-size: 1.2rem; }
       .section { padding-block: 3.5rem; }
       .section-heading { display: block; margin-bottom: 1.6rem; }
@@ -461,7 +464,7 @@
       <div class="hero-grid">
         <div>
           <p class="eyebrow">IT operations · Digital growth · Support</p>
-          <h1 id="hero-title">Mahamud Hasan <span class="name-accent">Shovon</span></h1>
+          <h1 id="hero-title"><span class="name-first">Mahamud Hasan</span> <span class="name-accent">Shovon</span></h1>
           <p class="hero-title">IT Executive &amp; Social Media Manager</p>
           <p class="lede">I help teams stay productive with dependable IT support and help brands turn online attention into leads through social strategy and automation.</p>
           <div class="hero-actions">
