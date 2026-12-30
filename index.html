@@ -353,6 +353,9 @@
     .contact-panel h2 { max-width: 12ch; margin-bottom: .7rem; }
     .contact-panel p { max-width: 37rem; margin: 0; color: var(--muted); }
     .contact-options { display: flex; flex-direction: column; align-items: flex-start; gap: .75rem; }
+    .contact-actions { display: flex; align-items: center; flex-wrap: wrap; gap: .75rem; }
+    .button.whatsapp { border-color: #25d366; background: #25d366; color: #07140b; }
+    .button.whatsapp:hover { border-color: #67e995; background: #67e995; color: #07140b; box-shadow: 0 9px 22px rgba(37, 211, 102, .2); }
     .contact-email { font-size: .94rem; font-weight: 700; text-decoration: none; }
     .contact-email:hover { text-decoration: underline; }
     .social-links { display: flex; flex-wrap: wrap; gap: 1.2rem; margin-top: 1.5rem; }
@@ -628,7 +631,10 @@
           </div>
         </div>
         <div class="contact-options">
-          <a class="button" href="mailto:shovon.cse.ugv@gmail.com">Email me <span aria-hidden="true">↗</span></a>
+          <div class="contact-actions">
+            <a class="button" href="mailto:shovon.cse.ugv@gmail.com">Email me <span aria-hidden="true">↗</span></a>
+            <a class="button whatsapp" href="https://wa.me/8801519609031" target="_blank" rel="noopener noreferrer" aria-label="Chat with me on WhatsApp at +880 1519-609031">WhatsApp <span aria-hidden="true">↗</span></a>
+          </div>
           <a class="contact-email" href="mailto:shovon.cse.ugv@gmail.com">shovon.cse.ugv@gmail.com</a>
           <a class="contact-email" href="tel:+8801519609031">+880 1519-609031</a>
           <a class="contact-email" href="tel:+8801974497197">+880 1974-497197</a>
